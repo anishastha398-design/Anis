@@ -1,0 +1,320 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fc;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+header {
+    background: linear-gradient(135deg, #0d47a1, #1976d2, #42a5f5);
+    color: white;
+    padding: 45px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 38px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 17px;
+    color: #e3f2fd;
+}
+
+
+/* 3. NAVIGATION BAR */
+
+nav {
+    background-color: #172b4d !important;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+nav a {
+    color: white !important;
+    padding: 15px 22px !important;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #1976d2 ;
+    color: white ;
+}
+
+
+.w3-container {
+    transition: 0.3s ease;
+}
+
+h2 {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+p {
+    line-height: 1.8;
+}
+
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+img.w3-image {
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    margin-top: 20px;
+}
+
+
+.w3-card,
+.w3-card-4 {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.w3-card:hover,
+.w3-card-4:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+
+.w3-button {
+    border-radius: 7px;
+    font-weight: bold;
+    padding: 12px 22px;
+    transition: all 0.3s ease;
+}
+
+.w3-button:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+
+
+form {
+    background-color: white;
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    color: #263238;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd5e0;
+    border-radius: 7px;
+    font-size: 15px;
+    background-color: #ffffff;
+    margin-bottom: 15px;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    outline: none;
+    border: 2px solid #1976d2;
+    box-shadow: 0 0 5px rgba(25, 118, 210, 0.2);
+}
+
+form input[type="checkbox"] {
+    width: auto;
+}
+
+
+
+
+.w3-responsive {
+    border-radius: 10px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #1565c0;
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+td {
+    padding: 14px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f5f9ff;
+}
+
+tbody tr:hover {
+    background-color: #e3f2fd;
+    }
+
+
+footer {
+    background-color: #172b4d !important;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 0;
+}
+
+footer h3,
+footer h4 {
+    color: white;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #dce6f5;
+    font-size: 14px;
+}
+
+
+
+.w3-light-grey {
+    background-color: #f1f5fb;
+}
+
+.w3-blue {
+    background-color: #1565c0;
+}
+
+
+
+@media screen and (max-width: 768px) {
+
+    header {
+        padding: 30px 15px;
+    }
+
+    header h1 {
+        font-size: 29px;
+    }
+
+    header p {
+        font-size: 15px;
+    }
+
+    nav a {
+        padding: 12px 10px;
+        font-size: 13px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    .w3-padding-64 {
+        padding-top: 35px;
+        padding-bottom: 35px;
+    }
+
+    .w3-card,
+    .w3-card-4 {
+        margin-bottom: 15px;
+    }
+
+    th,
+    td {
+        padding: 10px;
+        font-size: 13px;
+    }
+}
+
+
+
+@media screen and (max-width: 480px) {
+
+    header h1 {
+        font-size: 23px;
+        letter-spacing: 1px;
+    }
+
+    header p {
+        font-size: 13px;
+    }
+
+    nav a {
+        padding: 11px 7px;
+        font-size: 11px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    .w3-button {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    form {
+        padding: 18px;
+    }
+
+    th,
+    td {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    footer {
+        padding: 22px 10px;
+    }
+}
+
+
