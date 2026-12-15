@@ -3,17 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>index - Home</title>
-
+    <title>Student Portal - Home</title>
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
     <link rel="stylesheet" href="style.css">
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
 </head>
-
 <body>
-
     <header class="w3-container w3-blue w3-center w3-padding-32">
-        <h1><b> STUDENT PORTAL</b></h1>
+        <h1><b>STUDENT PORTAL</b></h1>
         <p>Welcome to Our Student Information System</p>
     </header>
 
@@ -21,94 +18,68 @@
         <a href="index.html" class="w3-bar-item w3-button w3-blue">Home</a>
         <a href="registration.html" class="w3-bar-item w3-button">Registration</a>
         <a href="students.html" class="w3-bar-item w3-button">Students</a>
+         
     </nav>
 
-    <div class="w3-container w3-center w3-padding-64 w3-light-grey">
+    <main>
+        <section class="w3-container w3-center w3-padding-64 w3-light-grey">
+            <h2 class="w3-text-blue"><b>Welcome to Student Portal</b></h2>
+            <h4>Your Future Starts With Education!</h4>
+            <p class="w3-large">
+                Welcome to our Student Portal. This website helps students
+                access information, register easily, and explore student details.
+                Our goal is to make student information simple and convenient.
+            </p>
+            <img src="images/photo.jpeg" alt="Student standing beside the sea"
+                 class="w3-image w3-round-large student-photo">
+            <br><br>
+            <a href="registration.html" class="w3-button w3-blue w3-round-large w3-padding-large">Register Now</a>
+            <a href="students.html" class="w3-button w3-green w3-round-large w3-padding-large">View Students</a>
+        </section>
 
-        <h2 class="w3-text-blue"><b>Welcome to Student Portal</b></h2>
-
-        <h4>Your Future Starts With Education!</h4>
-
-        <p class="w3-large">
-            Welcome to our Student Portal. This website helps students
-            access information, register easily, and explore student details.
-            Our goal is to make student information simple and convenient.
-        </p>
-
-        <img src="photo.jpeg" alt="">
-             alt="Student"
-             class="w3-image w3-round-large"
-             style="width:300px; max-width:100%;">
-
-        <br><br>
-
-        <a href="registration.html" class="w3-button w3-blue w3-round-large w3-padding-large">
-            Register Now
-        </a>
-
-        <a href="students.html" class="w3-button w3-green w3-round-large w3-padding-large">
-            View Students
-        </a>
-
-    </div>
-
-    <div class="w3-container w3-padding-48">
-
-        <h2 class="w3-center w3-text-blue"><b>About Our Portal</b></h2>
-
-        <p class="w3-center">
-            Our Student Portal provides useful services for students.
-        </p>
-
-        <div class="w3-row-padding w3-margin-top">
-
-            <div class="w3-third w3-margin-bottom">
-                <div class="w3-card w3-padding w3-center">
-                    <h3>Education</h3>
-                    
+        <section class="w3-container w3-padding-48">
+            <h2 class="w3-center w3-text-blue"><b>About Our Portal</b></h2>
+            <p class="w3-center">Our Student Portal provides useful services for students.</p>
+            <div class="w3-row-padding w3-margin-top">
+                <div class="w3-third w3-margin-bottom">
+                    <div class="w3-card w3-padding w3-center">
+                        <h3>Education</h3>
+                        <p>Find and manage useful academic information.</p>
+                    </div>
+                </div>
+                <div class="w3-third w3-margin-bottom">
+                    <div class="w3-card w3-padding w3-center">
+                        <h3>Registration</h3>
+                        <p>Register your personal and academic information easily.</p>
+                    </div>
+                </div>
+                <div class="w3-third w3-margin-bottom">
+                    <div class="w3-card w3-padding w3-center">
+                        <h3>Students</h3>
+                        <p>Explore student information and student records.</p>
+                    </div>
                 </div>
             </div>
+        </section>
 
-            <div class="w3-third w3-margin-bottom">
-                <div class="w3-card w3-padding w3-center">
-                    <h3> Registration</h3>
-                    <p>Register your personal and academic information easily.</p>
-                </div>
+        <section class="w3-container w3-light-grey w3-padding-48">
+            <h2 class="w3-center w3-text-blue"><b>Why Choose Our Portal?</b></h2>
+            <div class="w3-content">
+                <ul class="w3-ul w3-card w3-white">
+                    <li>Easy Student Registration</li>
+                    <li>Simple and User-Friendly Design</li>
+                    <li>Organized Student Information</li>
+                    <li>Responsive Website Design</li>
+                    <li>Easy Navigation Between Pages</li>
+                </ul>
             </div>
-
-            <div class="w3-third w3-margin-bottom">
-                <div class="w3-card w3-padding w3-center">
-                    <h3> Students</h3>
-                    <p>Explore student information and student records.</p>
-                </div>
-            </div>
-
-        </div>
-    </div>
-
-    <div class="w3-container w3-light-grey w3-padding-48">
-
-        <h2 class="w3-center w3-text-blue"><b>Why Choose Our Portal?</b></h2>
-
-        <div class="w3-content">
-            <ul class="w3-ul w3-card w3-white">
-                <li> Easy Student Registration</li>
-                <li> Simple and User-Friendly Design</li>
-                <li> Organized Student Information</li>
-                <li> Responsive Website Design</li>
-                <li>Easy Navigation Between Pages</li>
-            </ul>
-        </div>
-
-    </div>
+        </section>
+    </main>
 
     <footer class="w3-container w3-dark-grey w3-center w3-padding-32">
-
         <h3>Student Portal</h3>
         <p>Education is the Key to Success.</p>
         <p>© 2026 Student Portal. All Rights Reserved.</p>
-
     </footer>
-
 </body>
 </html>

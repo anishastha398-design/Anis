@@ -3,15 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title> Students</title>
-
+    <title>Student Portal - Students</title>
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
-
 <body>
-
     <header class="w3-container w3-blue w3-center w3-padding-32">
         <h1><b>STUDENT PORTAL</b></h1>
         <p>Student Information and Directory</p>
@@ -23,23 +20,12 @@
         <a href="students.html" class="w3-bar-item w3-button w3-blue">Students</a>
     </nav>
 
-    <div class="w3-container w3-padding-48 w3-light-grey">
-
-        <h2 class="w3-center w3-text-blue">
-            <b> Student Directory</b>
-        </h2>
-
-        <p class="w3-center w3-large">
-            Welcome to our student information page.
-        </p>
-
-        <div class="w3-content" style="max-width:1100px">
-
-    
+    <main class="w3-container w3-padding-48 w3-light-grey">
+        <h2 class="w3-center w3-text-blue"><b>Student Directory</b></h2>
+        <p class="w3-center w3-large">Welcome to our student information page.</p>
+        <div class="w3-content directory-wrap">
             <div class="w3-responsive w3-card w3-white w3-margin-top">
-
                 <table class="w3-table-all w3-hoverable">
-
                     <thead>
                         <tr class="w3-blue">
                             <th>No.</th>
@@ -50,13 +36,15 @@
                             <th>Status</th>
                         </tr>
                     </thead>
+                    <tbody id="studentTableBody"></tbody>
+                </table>
+            </div>
+            <p id="emptyMessage" class="w3-center"></p>
+        </div>
+    </main>
 
-                    <tbody>
-
-                        <tr>
-                            <td>1</td>
-                            <td>ST001</td>
-                            <td>Anisha Shrestha</td>
-                            <td>anishastha398gmail.com</td>
-                            <td>Information Technology</td>
-                            <td><span class="w3-tag w3-green w
+    <footer class="w3-container w3-dark-grey w3-center w3-padding-32">
+        <p>© 2026 Student Portal</p>
+    </footer>
+</body>
+</html>
